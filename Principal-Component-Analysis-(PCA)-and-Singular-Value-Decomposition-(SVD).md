@@ -3,7 +3,7 @@
 
 ## **Singular Value Decomposition (SVD)**
 
-Singular value decomposition is a factorization of matrix. Specifically, m x n matrix M is factorized by singular value decomposition (SVD) in a form of M = U $\Sigma$ V. U is m x m complex unitary matrix, $\Sigma$ is m x n rectangular diagonal matrix with non-negative real numbers in diagonal, and V is n x n complex unitary matrix.
+Singular value decomposition is a factorization of matrix. Specifically, m x n matrix M is factorized by singular value decomposition (SVD) in a form of M = U $\Sigma$ V. U is m x m complex unitary matrix and the columns of which is called left singular vectors of matrix M. $\Sigma$ is m x n rectangular diagonal matrix with non-negative real numbers in diagonal which diagonal real numbers are called singular values of matrix M. V is n x n complex unitary matrix and the columns of which is called right singular vectors of matrix M.
 
 
 ## **Unitary Matrix**
